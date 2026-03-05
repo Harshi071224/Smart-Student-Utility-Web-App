@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Smart Student Utility Web App</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+<h1>Smart Student Utility Web App</h1>
+
+</header>
+
+<nav>
+<button onclick="showSection('home')">Home</button>
+<button onclick="showSection('about')">About</button>
+<button onclick="showSection('grade')">Grade Calculator</button>
+<button onclick="showSection('palindrome')">Palindrome</button>
+<button onclick="showSection('number')">Number Analyzer</button>
+<button onclick="showSection('login')">Login</button>
+</nav>
+
+<section id="home" class="active">
+<div class="card">
+<h2>Home</h2>
+<p>Welcome to Smart Student Utility Web App.</p>
+</div>
+</section>
+
+<section id="about">
+<div class="card">
+<h2>About Us</h2>
+<p>This project includes Grade Calculator, Palindrome Checker, Number Analyzer and Login Validation using HTML CSS JavaScript.</p>
+</div>
+</section>
+
+<section id="grade">
+<div class="card">
+<h2>Student Grade Calculator</h2>
+
+<input type="text" id="studentName" placeholder="Student Name">
+
+<input type="number" class="marks" placeholder="English">
+<input type="number" class="marks" placeholder="Kannada">
+<input type="number" class="marks" placeholder="Chemistry">
+<input type="number" class="marks" placeholder="History">
+<input type="number" class="marks" placeholder="Computer">
+
+<button onclick="calculateGrade()">Calculate</button>
+<button onclick="resetGrade()">Reset</button>
+
+<p id="gradeResult"></p>
+
+</div>
+</section>
+
+<section id="palindrome">
+<div class="card">
+
+<h2>Palindrome Checker</h2>
+
+<input type="text" id="palInput" placeholder="Enter Word">
+
+<button onclick="checkPalindrome()">Check</button>
+
+<p id="palResult"></p>
+
+</div>
+</section>
+
+<section id="number">
+
+<div class="card">
+
+<h2>Number Analyzer</h2>
+
+<input type="number" id="numInput" placeholder="Enter Number">
+
+<button onclick="analyzeNumber()">Analyze</button>
+
+<p id="numResult"></p>
+<p id="loopResult"></p>
+
+</div>
+
+</section>
+
+<section id="login">
+
+<div class="card">
+
+<h2>Login</h2>
+
+<input type="text" id="username" placeholder="Username">
+
+<input type="password" id="password" placeholder="Password">
+
+<button onclick="validateLogin()">Login</button>
+
+<p id="loginResult"></p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Smart Student Utility Web App</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
